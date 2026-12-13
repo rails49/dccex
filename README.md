@@ -1,5 +1,10 @@
 # dccex
 
+> The code moved to the folder
+> [`dccex/`](https://github.com/rails49/rails49/tree/main/dccex) of
+> `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 The dcc-ex project: the UI for the command station, and the two processes that
 talk to it.
 
